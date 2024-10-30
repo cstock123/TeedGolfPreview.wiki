@@ -22,5 +22,5 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ## Card Round Animation
 
-![LoginAnimation](https://github.com/user-attachments/assets/7e3b965f-32e8-4fcf-92aa-c2f5967fdfb6)
+![CardRoundAnimation](https://github.com/user-attachments/assets/4368a84e-c516-4699-acc8-290fe8c8da63)
 
