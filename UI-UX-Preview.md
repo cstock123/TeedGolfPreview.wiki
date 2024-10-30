@@ -26,13 +26,13 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ## Card Round Animation
 
-![CardRoundAnimation](https://github.com/user-attachments/assets/4368a84e-c516-4699-acc8-290fe8c8da63)
+[[https://github.com/cstock123/TeedGolfPreview/blob/master/Images/CardRoundAnimation.gif|alt=CardRoundAnimation]]
 
 ## Other UI design implementations.
 ### Add Round Page
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/6cb7a39e-d7ff-4bf7-9ecb-5608ac945009" width="300" />
-  <img src="https://github.com/user-attachments/assets/6254944c-5d94-43e4-9ac4-cb3f2f341ddb" width="300" />
+  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/AddRound1.png" width="300" />
+  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/AddRound2.png" width="300" />
 </p>
 
 ### Contacts Page
