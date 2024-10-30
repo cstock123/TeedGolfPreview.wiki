@@ -33,11 +33,11 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ## Other UI design implementations.
 ### Add Round Page
-
+<p>
   <img src="https://github.com/user-attachments/assets/6c0db357-12bd-492a-af18-4284c4b2bb5a" width="300" />
   <img src="https://github.com/user-attachments/assets/6cb7a39e-d7ff-4bf7-9ecb-5608ac945009" width="300" />
   <img src="https://github.com/user-attachments/assets/6254944c-5d94-43e4-9ac4-cb3f2f341ddb" width="300" />
-
+</p>
 
 
 ### Add Round Page
