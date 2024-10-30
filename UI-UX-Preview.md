@@ -37,8 +37,8 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ### Contacts Page
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/8013484f-0703-418b-a2c1-2c17480830f9" width="300" />
-  <img src="https://github.com/user-attachments/assets/a7e8572c-a1f6-44c0-b488-738063b3bf95" width="300" />
+  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage1.png" width="300" />
+  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage2.png" width="300" />
 </p>
 
 ### Hole Details Page
