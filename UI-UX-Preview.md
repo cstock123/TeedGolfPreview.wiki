@@ -4,11 +4,9 @@
 
 The login page is positioned above the home content, so when the user logs in, we animate the positions of both views. Additionally, the background is animated using a parallax effect with the hills.
 
-![LoginAnimation](Images/LoginAnimation.gif)
+[Images/LoginAnimation.gif]
 
 ## Profile to Navigation Bar swap animation
-
-
 
 <details>
 <summary> Animation Details </summary>
