@@ -1,1 +1,1 @@
-UI/UX Preview
+![LoginAnimation](https://github.com/user-attachments/assets/7e3b965f-32e8-4fcf-92aa-c2f5967fdfb6)
