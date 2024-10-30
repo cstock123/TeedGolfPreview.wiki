@@ -37,7 +37,7 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ### Contacts Page
 <p float="left">
-  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage1.png" width="300" />
+  <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage.png" width="300" />
   <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage2.png" width="300" />
 </p>
 
