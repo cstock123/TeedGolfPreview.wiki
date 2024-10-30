@@ -4,8 +4,7 @@
 
 The login page is positioned above the home content, so when the user logs in, we animate the positions of both views. Additionally, the background is animated using a parallax effect with the hills.
 
-<img src="Images/LoginAnimation.gif">
-[Images/LoginAnimation.gif]
+[[https://github.com/cstock123/TeedGolfPreview/blob/master/Images/LoginAnimation.gif|alt=LoginAnimation]]
 
 ## Profile to Navigation Bar swap animation
 
