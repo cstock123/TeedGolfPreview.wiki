@@ -34,16 +34,16 @@ This complex animation is doing a lot of things. The entire animation is linked 
 ## Other UI design implementations.
 ### Add Round Page
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/6c0db357-12bd-492a-af18-4284c4b2bb5a" width="300" />
   <img src="https://github.com/user-attachments/assets/6cb7a39e-d7ff-4bf7-9ecb-5608ac945009" width="300" />
   <img src="https://github.com/user-attachments/assets/6254944c-5d94-43e4-9ac4-cb3f2f341ddb" width="300" />
 </p>
 
-
-### Add Round Page
-![AddRoundPage](https://github.com/user-attachments/assets/171bbce9-e3bf-4703-b499-5f5becaed48b)
 ### Contacts Page
-![ContactsPage](https://github.com/user-attachments/assets/419b5895-661e-407e-af44-c068d18ff67e)
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/8013484f-0703-418b-a2c1-2c17480830f9" width="300" />
+  <img src="https://github.com/user-attachments/assets/a7e8572c-a1f6-44c0-b488-738063b3bf95" width="300" />
+</p>
+
 ### Hole Details Page
 ![HoleDetailsPage](https://github.com/user-attachments/assets/63c00ee8-a5e2-493c-bc41-8e0d3c0954c5)
 ### Round Details Page
