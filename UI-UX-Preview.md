@@ -1,5 +1,3 @@
 
 
-
-https://github.com/user-attachments/assets/dd4b025f-077f-4dab-99e8-f5c5dc38408e
-
+![LoginAnimation](https://github.com/user-attachments/assets/b8ac453b-7b65-4156-ac2f-8f6b0091d993)
