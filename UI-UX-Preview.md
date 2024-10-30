@@ -20,3 +20,7 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ![ProfileSwapAnimation](https://github.com/user-attachments/assets/f51c2edf-1211-4079-9261-e03d0b8ffc0f)
 
+## Card Round Animation
+
+![LoginAnimation](https://github.com/user-attachments/assets/7e3b965f-32e8-4fcf-92aa-c2f5967fdfb6)
+
