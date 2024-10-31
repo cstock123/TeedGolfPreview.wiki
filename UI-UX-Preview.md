@@ -47,6 +47,7 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 ### Hole Details Page
 <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/HoleDetailsPage.gif" width="300" />
+
 ### Round Details Page
 <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/RoundDetailsPage.png" width="300" />
 
