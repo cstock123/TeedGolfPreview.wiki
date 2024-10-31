@@ -35,6 +35,10 @@ This complex animation is doing a lot of things. The entire animation is linked 
   <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/AddRound2.png" width="300" />
 </p>
 
+### Score Card Input
+
+[[https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ScoreCardInput.gif|alt=ScoreCardInput]]
+
 ### Contacts Page
 <p float="left">
   <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ContactsPage.png" width="300" />
