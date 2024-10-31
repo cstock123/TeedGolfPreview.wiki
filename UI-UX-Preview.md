@@ -2,7 +2,13 @@
 
 ## Login Parallax effect
 
-The login page is positioned above the home content, so when the user logs in, we animate the positions of both views. Additionally, the background is animated using a parallax effect with the hills.
+<details>
+<summary> Animation Details </summary>
+
+The login page is positioned above the home content, so when the user logs in, the positions of both views are translated in sync with each other.  
+
+Each layer of the hills in the background are animated at a different rate, so it creates a cool parallax effect.
+</details>
 
 <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/LoginAnimation.gif" width="300"/>
 
