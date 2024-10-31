@@ -22,7 +22,7 @@ This complex animation is doing a lot of things. The entire animation is linked 
 1. The bell navigation icon moves to the left as well as animating it's foreground color due to the changing background color.
 </details>
 
-[[https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ProfileSwapAnimation.gif|alt=ProfileSwapAnimation]]
+<img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/ProfileSwapAnimation.gif" width="300" />
 
 ## Card Round Animation
 
