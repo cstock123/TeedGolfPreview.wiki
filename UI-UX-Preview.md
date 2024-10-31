@@ -28,7 +28,7 @@ This complex animation is doing a lot of things. The entire animation is linked 
 
 [[https://github.com/cstock123/TeedGolfPreview/blob/master/Images/CardRoundAnimation.gif|alt=CardRoundAnimation]]
 
-## Other UI design implementations.
+## Other Page Designs
 ### Add Round Page
 <p float="left">
   <img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/AddRound1.png" width="300" />
@@ -46,9 +46,9 @@ This complex animation is doing a lot of things. The entire animation is linked 
 </p>
 
 ### Hole Details Page
-![HoleDetailsPage](https://github.com/user-attachments/assets/63c00ee8-a5e2-493c-bc41-8e0d3c0954c5)
+<img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/HoleDetailsPage.gif" width="300" />
 ### Round Details Page
-![RoundDetailsPage](https://github.com/user-attachments/assets/8e28d64f-b060-43ef-9232-965acc9eafe3)
+<img src="https://github.com/cstock123/TeedGolfPreview/blob/master/Images/RoundDetailsPage.png" width="300" />
 
 
 
